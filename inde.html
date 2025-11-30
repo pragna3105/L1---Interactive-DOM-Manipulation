@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive DOM Manipulation - Q13</title>
+  <style>
+    /* small styles to make the demo readable */
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    .controls {
+      margin-bottom: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      max-width: 600px;
+    }
+
+    .controls .row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    #preview {
+      padding: 20px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      max-width: 600px;
+      min-height: 80px;
+    }
+
+    button {
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: 1px solid #888;
+      background: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Interactive DOM Manipulation (Q13)</h1>
+
+  <div class="controls">
+    <div class="row">
+      <label for="colorInput">Enter color name:</label>
+      <input id="colorInput" type="text" placeholder="e.g. tomato or #ff0000" />
+      <button id="changeBgBtn">Change Background</button>
+    </div>
+
+    <div class="row">
+      <label for="textInput">Enter text:</label>
+      <input id="textInput" type="text" placeholder="Type text to update the box" />
+      <button id="updateTextBtn">Update Text</button>
+    </div>
+  </div>
+
+  <div id="preview">This is the initial text inside the div.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
